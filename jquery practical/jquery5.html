@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="jquery5.css">
+</head>
+<body>
+
+    <h2>Contact Form</h2>
+
+    <form id="myForm">
+        <label>Name:</label>
+        <input type="text" id="name">
+        <span class="error" id="nameError">Name is required</span>
+
+        <label>Email:</label>
+        <input type="text" id="email">
+        <span class="error" id="emailError">Valid email is required</span>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="responseMessage"></div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+ #box {
+            width: 150px;
+            height: 150px;
+            background-color: teal;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        #panel {
+            background-color: lightgray;
+            padding: 10px;
+            display: none;
+            margin-top: 10px;
+        }
